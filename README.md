@@ -7,7 +7,8 @@ latest-month snapshot (A), raw six-month history (B), and history with
 18 engineered summaries (C) across logistic regression, random forest,
 and histogram gradient boosting.
 
-- [Presentation story](STORY.md)
+- [Complete project story, including the validation follow-ups](PROJECT_STORY.md)
+- [Original presentation script](STORY.md)
 - [IEEE report PDF](report/main.pdf) and [LaTeX source](report/main.tex)
 - [Frozen evaluation choices](results/freeze.json) and [evaluation design](DESIGN.md)
 

@@ -1,0 +1,21 @@
+model,baseline,metric,difference,lower95,upper95
+Original HGB C,Original XGB C,average_precision,-0.0046964180064089645,-0.00985016383501327,0.0009793020289376748
+Original HGB C,Original XGB C,captured,-5.0,-10.0,7.0
+Original RF C,Original XGB C,average_precision,-0.005449514246201326,-0.012572550102354326,0.0015950450458477518
+Original RF C,Original XGB C,captured,-1.0,-7.0,10.0
+CatBoost (AP),Original XGB C,average_precision,-0.0019511574479585958,-0.007978321926584578,0.004364161629166865
+CatBoost (AP),Original XGB C,captured,-4.0,-11.0,9.0
+LightGBM (AP),Original XGB C,average_precision,-0.0030584243912143982,-0.008555876654248437,0.0026733423719251964
+LightGBM (AP),Original XGB C,captured,-3.0,-12.0,7.0
+RBF SVM (AP),Original XGB C,average_precision,-0.017703973467371403,-0.02716814622320774,-0.006811041199207615
+RBF SVM (AP),Original XGB C,captured,-3.0,-13.0,10.024999999999977
+XGBoost (AP),Original XGB C,average_precision,0.0,0.0,0.0
+XGBoost (AP),Original XGB C,captured,0.0,0.0,0.0
+CatBoost (top 10%),Original XGB C,average_precision,-0.004081651991311164,-0.011572344148428382,0.0028278994436377472
+CatBoost (top 10%),Original XGB C,captured,-11.0,-20.0,4.0
+LightGBM (top 10%),Original XGB C,average_precision,-0.006655705163780001,-0.012221842990208894,-0.001218964890113014
+LightGBM (top 10%),Original XGB C,captured,-7.0,-13.0,5.0
+RBF SVM (top 10%),Original XGB C,average_precision,-0.01306505906067168,-0.021467794539795478,-0.0029267664737979747
+RBF SVM (top 10%),Original XGB C,captured,-8.0,-14.0,5.0
+XGBoost (top 10%),Original XGB C,average_precision,-0.008168195441963899,-0.013802205373214515,-0.0023452374745788845
+XGBoost (top 10%),Original XGB C,captured,-5.0,-12.0,7.0

@@ -1,0 +1,100 @@
+\documentclass[conference]{IEEEtran}
+\usepackage{booktabs}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{balance}
+\usepackage[hidelinks]{hyperref}
+\input{results}
+\title{Repayment Drift: Do Six Months of Repayment History Improve Next-Month Credit-Card Default Ranking?}
+\author{\IEEEauthorblockN{Ranjith Saravanan, Kartik Rasraj, and Subiksha K}
+\IEEEauthorblockA{PGDM Business Data Analytics, Goa Institute of Management\IfFileExists{author-details.tex}{\input{author-details}}{}}}
+\begin{document}
+\maketitle
+\begin{abstract}
+A lender with a limited review queue needs to rank customers by next-month default risk. We test whether six months of account history improve on a one-month snapshot and whether engineered trajectory summaries yield a further gain. We compare three feature views across logistic regression, random forest, and histogram gradient boosting on 30,000 credit-card records from one historical panel. Identical predictor profiles stay together across partitions and cross-validation folds. We evaluate nine frozen configurations on 5,996 held-out customers and quantify paired differences with a group bootstrap. \ResultAbstract
+\end{abstract}
+\begin{IEEEkeywords}
+credit-card default, review capacity, repayment history, average precision, grouped validation
+\end{IEEEkeywords}
+
+\section{Introduction}
+Imagine two customers with the same repayment status this month. One had several earlier months with recorded delays, and the other had none. If a collections team can review only one account in ten, should these customers receive the same priority? We study whether the ranking improves when historical repayment, bill, and payment records are available and whether summaries of their trajectory help a model use that history.
+
+RQ1 compares raw six-month history with the latest-month snapshot. RQ2 tests the incremental value of engineered summaries. RQ3 compares observed outcomes along different paths within the same latest status. RQ4 measures how many defaults each ranking captures at an equal review capacity.
+
+\section{Related Work}
+Yeh and Lien compared methods for estimating default probabilities on the source dataset \cite{yeh}. Lessmann et al. benchmarked classifiers across credit-scoring datasets \cite{lessmann}. Our experiment holds the model family and evaluation sample fixed while varying the amount and representation of account history. Precision--recall analysis is informative under an imbalanced outcome \cite{saito}. We complement average precision (AP) with the number of defaults captured in queues of fixed size.
+
+\section{Data and Feature Views}
+The UCI dataset records 30,000 credit-card customers in Taiwan in 2005 and includes a binary next-month default label \cite{uci}. The monthly records cover April through September. ID is used for audit and ranking tie breaks. Age and credit limit supply common context. Sex, education, and marital status are excluded from model inputs.
+
+\begin{table}[ht]
+\centering\footnotesize
+\caption{Nested feature views used for every model family}
+\begin{tabular}{@{}clp{.68\columnwidth}@{}}
+\toprule
+View & Inputs & Account information \\
+\midrule
+A & 5 & Age, credit limit, latest repayment status, latest bill and payment. \\
+B & 20 & Age, credit limit, six monthly statuses, bills and payments. \\
+C & 38 & B plus 18 summaries of delay persistence (3), direction (4), bill movement (6), and payment behavior (5). \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+C includes the longest delay run, changes in delay frequency, bill slopes and bill-to-limit summaries, and runs of zero payments. Raw status codes are categorical. For path analysis, we flag status codes of at least 2, with a cutoff of 1 as a sensitivity check. Comparing the counts in April--June and July--September gives improving (fewer flagged months), deteriorating (more), stable (identical flags in all six months), and ambiguous (equal counts with changing flags). This measures net frequency of recorded delays.
+
+\section{Evaluation Design}
+\subsection{Partitions and training}
+The split assigns 18,004 customers to training, 6,000 to validation, and 5,996 to test. Groups are formed from identical values across all 23 original predictors, excluding ID and the outcome. Each group stays in one partition and one training CV fold. The nine comparisons share five stratified group folds. Status categories are one-hot encoded, and logistic-regression numeric inputs are standardized. Learned transformations are fitted within the corresponding training data.
+
+We compare L2-regularized logistic regression, a 200-tree random forest, and histogram gradient boosting. Each model--view pair receives 30 distinct configurations and five CV folds. We first recovered scores for 121 configurations from the earlier Windows runs. A cross-platform spot check found a small difference on one random-forest fold, so we recomputed all 1,350 scores in one macOS environment for the final analysis. Selection within a pair uses highest mean CV AP, then lower mean Brier score and stable candidate ID for exact ties. Each winner is fitted on training only. Validation AP identifies the primary model, with exact ties broken by view size and fixed family order. The selected configurations, validation predictions, and protocol were recorded before the single test stage. That stage scores all nine previously specified comparisons using training-only fits.
+
+\subsection{Ranking, capacity and uncertainty}
+We report AP, ROC-AUC, Brier score, and log loss. At review share $q\in\{.05,.10,.20\}$, we take $k=\lceil qN\rceil$ customers. Let $D$ be observed defaults and $D_k$ defaults in the queue. Precision is $D_k/k$, recall is $D_k/D$, and lift is precision divided by $D/N$. Scores are ordered descending with ascending source ID on ties. The latest-status baseline ranks positive codes descending and ties all nonpositive codes. Uniform random selection has expected capture $kD/N$.
+
+We use 1,000 shared bootstrap draws of duplicate-profile groups with replacement. Every draw retains all rows in the sampled groups and recomputes rankings and capacity. Percentile intervals summarize paired differences, conditional on fitted models. Intervals are pointwise and exploratory. Path rates are descriptive, and exports flag groups with fewer than 100 customers.
+
+\section{Results}
+\subsection{Value of historical information}
+\input{model_table}
+\input{contrast_table}
+\ResultHistory
+
+\subsection{Different paths within the same latest status}
+\input{path_table}
+\ResultPaths
+
+\subsection{Review queues at equal capacity}
+\input{capacity_table}
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\columnwidth]{capacity.pdf}
+\caption{Held-out defaults captured by the frozen primary model, latest-status rule, and random selection in expectation. Each capacity uses the same number of slots across rankings.}
+\label{fig:capture}
+\end{figure}
+\ResultCapacity
+
+\section{Discussion}
+The B--A contrast combines repeated observations of repayment, bills, and payments. The C--B contrast asks whether derived summaries make the existing information easier to use. Within-status results are descriptive associations and may reflect differences in customers or prior account conditions. The holdout represents different customers from one issuer and one 2005 observation window. Operational use would require evaluation on a future cohort and in the intended institution. The experiment measures recovery of recorded defaults under a review constraint. The causal effect and financial value of collections contact are outside its scope.
+
+\raggedbottom
+\balance
+\section{Reproducibility}
+The project package includes the attributed dataset, feature and partition manifests, fold scores, validation and test predictions, and executable scripts.
+
+The continuation used Python 3.13, scikit-learn 1.7.2, NumPy 2.3.5, and pandas 2.3.3. The archived Windows results are supplied as development history. The README specifies both the resume and full-rerun procedures and the commands for building this report. \RepoStatement
+
+\subsection{AI Use Declaration}
+An earlier draft records Anthropic Claude assistance with project-note consolidation, prose, and LaTeX editing. OpenAI Codex assisted with repository organization, implementation and verification of the continuation and evaluation scripts, analysis of outputs, and drafting and formatting this revision. \ReviewDisclosure
+
+\section{Conclusion}
+\ResultConclusion
+
+\begin{thebibliography}{5}
+\bibitem{uci} I.-C. Yeh, \emph{Default of Credit Card Clients}, UCI Machine Learning Repository, 2009, doi: \href{https://doi.org/10.24432/C55S3H}{10.24432/C55S3H}.
+\bibitem{yeh} I.-C. Yeh and C.-H. Lien, The comparisons of data mining techniques for the predictive accuracy of probability of default of credit card clients, \emph{Expert Syst. Appl.}, vol. 36, no. 2, pp. 2473--2480, 2009.
+\bibitem{lessmann} S. Lessmann, B. Baesens, H.-V. Seow, and L. C. Thomas, Benchmarking state-of-the-art classification algorithms for credit scoring: An update of research, \emph{Eur. J. Oper. Res.}, vol. 247, no. 1, pp. 124--136, 2015.
+\bibitem{saito} T. Saito and M. Rehmsmeier, The precision-recall plot is more informative than the ROC plot when evaluating binary classifiers on imbalanced datasets, \emph{PLoS ONE}, vol. 10, no. 3, Art. no. e0118432, 2015.
+\end{thebibliography}
+\end{document}

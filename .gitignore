@@ -11,3 +11,4 @@ report/author-details.tex
 report/submission.pdf
 results/cv_cache*/
 *.tmp
+runs/

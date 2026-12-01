@@ -1,0 +1,94 @@
+{
+  "selected": "HGB_C",
+  "configurations": {
+    "LR_A": {
+      "id": "candidate_012",
+      "params": {
+        "model__C": 0.7
+      }
+    },
+    "LR_B": {
+      "id": "original_03",
+      "params": {
+        "model__C": 0.1
+      }
+    },
+    "LR_C": {
+      "id": "candidate_061",
+      "params": {
+        "model__C": 5.0
+      }
+    },
+    "RF_A": {
+      "id": "candidate_079",
+      "params": {
+        "model__max_depth": 10,
+        "model__min_samples_leaf": 5
+      }
+    },
+    "RF_B": {
+      "id": "candidate_105",
+      "params": {
+        "model__max_depth": 12,
+        "model__min_samples_leaf": 5
+      }
+    },
+    "RF_C": {
+      "id": "original_04",
+      "params": {
+        "model__max_depth": 8,
+        "model__min_samples_leaf": 10
+      }
+    },
+    "HGB_A": {
+      "id": "candidate_144",
+      "params": {
+        "model__learning_rate": 0.03,
+        "model__max_iter": 150,
+        "model__max_leaf_nodes": 31
+      }
+    },
+    "HGB_B": {
+      "id": "candidate_165",
+      "params": {
+        "model__learning_rate": 0.03,
+        "model__max_iter": 150,
+        "model__max_leaf_nodes": 31
+      }
+    },
+    "HGB_C": {
+      "id": "original_02",
+      "params": {
+        "model__max_iter": 75,
+        "model__max_leaf_nodes": 15
+      }
+    }
+  },
+  "seed": 42,
+  "replicates": 1000,
+  "training_only_fit": true,
+  "dataset_sha256": "d5f9226c59206c15d5940feb7ac17fb2060bf9cb2cb1b36fb20c096f050b5a56",
+  "environment": {
+    "numpy": "2.3.5",
+    "pandas": "2.3.3",
+    "scipy": "1.16.3",
+    "scikit-learn": "1.7.2",
+    "joblib": "1.5.2",
+    "threadpoolctl": "3.5.0",
+    "python": "3.13.12",
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O"
+  },
+  "files": {
+    "DESIGN.md": "7a31610d32098cd0992bda91da03d0e3144e391cefb6d0750ecb0d1d2a91dc45",
+    "experiment.py": "5e0cf5f43555f7ea6972d15d43acb19bc54133d7a1ec673ef1a7a27fb8c8b91c",
+    "features.py": "0212a3164ebb3701ad89fa42535b7271de7656f6821cdd594e12180a8948303e",
+    "evaluate.py": "8d84aa45a8b10ecf6139dfec958af1f687303786311552057218cba92a5e5b2b",
+    "design/delay_frequency_paths_v1.json": "ff696474c22425e5e0aec82a7c4f5f8d8104a6463457392914bafde01cbbf4cb",
+    "design/execution_plan.json": "7c4299f57197c2a4597747b91454fc3c62321d921e72838db3ffb90e4cc3c0e9",
+    "design/feature_sets_A_B_C_v1.json": "e456db125a0dc48112dbc71704182bb3a4b2977ba98af0d28720b6f7f41ddc44",
+    "design/split_assignments.csv": "27ca7c6dc84c2dc9ef99364e4845b579fdf08c6f3634301ea87e3d15326dc3ba",
+    "design/training_cv_assignments_v1.csv": "9b4c9db8b8a6b8cda03f4df4f885ddd692b00c67ea3d95f798fd897c5aa1d39c"
+  },
+  "cv_sha256": "bee61fb060cd03a11898995430590e45f894c7c70614ebd42f133f6cf8dc3295",
+  "validation_predictions_sha256": "998970ee3c79eacb81112dc74ad48cb7820ed498a00ed6412151f84e493f24ea"
+}

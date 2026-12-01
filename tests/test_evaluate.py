@@ -1,9 +1,6 @@
-import sys
-
 import numpy as np
 import pandas as pd
 
-sys.path.insert(0, str(__import__("pathlib").Path(__file__).parents[1]))
 from evaluate import evaluate
 
 
@@ -34,6 +31,11 @@ def test_latest_nonpositive_codes_tie_by_id():
     latest = r["capacity"].query("predictor == 'latest' and capacity == .05").iloc[0]
     # k=1 and IDs 0,1 are the first tied latest rows.
     assert latest.captured == 1
+    expectation = r["capacity"].query("predictor == 'latest_tie_expected' and capacity == .05").iloc[0]
+    assert expectation.captured == 0.1
+    paired = r["paired"].query("contrast == 'selected-latest' and capacity == .05 and metric == 'captured'")
+    model_count = r["capacity"].query("predictor == 'LR_A' and capacity == .05").iloc[0].captured
+    assert paired.iloc[0].estimate == model_count - latest.captured
 
 
 def test_group_bootstrap_is_seeded_and_has_expected_contrasts():

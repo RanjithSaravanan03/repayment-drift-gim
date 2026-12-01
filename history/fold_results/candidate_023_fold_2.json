@@ -1,0 +1,15 @@
+{
+    "candidate_id": "candidate_023",
+    "model": "Logistic Regression",
+    "experiment": "A",
+    "fold": 2,
+    "parameters": {
+        "model__C": 500.0
+    },
+    "average_precision": 0.5302522412403087,
+    "roc_auc": 0.7589651011434551,
+    "log_loss": 0.4318696723519997,
+    "brier_score": 0.13442910566719807,
+    "fit_and_score_seconds": 0.1123216999694705,
+    "ram_available_after_fit_gb": 4.924053192138672
+}

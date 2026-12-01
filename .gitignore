@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+*.joblib
+report/*.aux
+report/*.fls
+report/*.fdb_latexmk
+report/*.log
+report/*.out
+report/author-details.tex
+report/submission.pdf
+results/cv_cache*/
+*.tmp

@@ -1,0 +1,126 @@
+{
+  "feature_columns": {
+    "A": [
+      "LIMIT_BAL",
+      "AGE",
+      "PAY_0",
+      "BILL_AMT1",
+      "PAY_AMT1"
+    ],
+    "B": [
+      "LIMIT_BAL",
+      "AGE",
+      "PAY_0",
+      "PAY_2",
+      "PAY_3",
+      "PAY_4",
+      "PAY_5",
+      "PAY_6",
+      "BILL_AMT1",
+      "BILL_AMT2",
+      "BILL_AMT3",
+      "BILL_AMT4",
+      "BILL_AMT5",
+      "BILL_AMT6",
+      "PAY_AMT1",
+      "PAY_AMT2",
+      "PAY_AMT3",
+      "PAY_AMT4",
+      "PAY_AMT5",
+      "PAY_AMT6"
+    ],
+    "C": [
+      "LIMIT_BAL",
+      "AGE",
+      "PAY_0",
+      "PAY_2",
+      "PAY_3",
+      "PAY_4",
+      "PAY_5",
+      "PAY_6",
+      "BILL_AMT1",
+      "BILL_AMT2",
+      "BILL_AMT3",
+      "BILL_AMT4",
+      "BILL_AMT5",
+      "BILL_AMT6",
+      "PAY_AMT1",
+      "PAY_AMT2",
+      "PAY_AMT3",
+      "PAY_AMT4",
+      "PAY_AMT5",
+      "PAY_AMT6",
+      "delay_ge2_months",
+      "delay_ge2_recent_run",
+      "delay_ge2_longest_run",
+      "delay_ge2_window_change",
+      "delay_ge2_onsets",
+      "delay_ge2_exits",
+      "delay_ge2_path",
+      "bill_window_change_ntd",
+      "bill_slope_ntd_per_month",
+      "bill_to_limit_latest",
+      "bill_to_limit_window_change",
+      "bill_zero_months",
+      "bill_negative_months",
+      "payment_window_change_ntd",
+      "payment_slope_ntd_per_month",
+      "payment_to_limit_window_change",
+      "payment_zero_months",
+      "payment_recent_zero_run"
+    ]
+  },
+  "categorical_columns": {
+    "A": [
+      "PAY_0"
+    ],
+    "B": [
+      "PAY_0",
+      "PAY_2",
+      "PAY_3",
+      "PAY_4",
+      "PAY_5",
+      "PAY_6"
+    ],
+    "C": [
+      "PAY_0",
+      "PAY_2",
+      "PAY_3",
+      "PAY_4",
+      "PAY_5",
+      "PAY_6",
+      "delay_ge2_path"
+    ]
+  },
+  "engineered_feature_groups": {
+    "delay_persistence": [
+      "delay_ge2_months",
+      "delay_ge2_recent_run",
+      "delay_ge2_longest_run"
+    ],
+    "delay_direction": [
+      "delay_ge2_window_change",
+      "delay_ge2_onsets",
+      "delay_ge2_exits",
+      "delay_ge2_path"
+    ],
+    "balance_behaviour": [
+      "bill_window_change_ntd",
+      "bill_slope_ntd_per_month",
+      "bill_to_limit_latest",
+      "bill_to_limit_window_change",
+      "bill_zero_months",
+      "bill_negative_months"
+    ],
+    "payment_behaviour": [
+      "payment_window_change_ntd",
+      "payment_slope_ntd_per_month",
+      "payment_to_limit_window_change",
+      "payment_zero_months",
+      "payment_recent_zero_run"
+    ]
+  },
+  "main_delay_condition": "repayment code >= 2",
+  "payment_bill_ratios": "Excluded; settlement alignment not verified",
+  "preprocessing_status": "No learned preprocessing fitted"
+}

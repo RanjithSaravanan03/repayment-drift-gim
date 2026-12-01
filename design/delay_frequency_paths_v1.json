@@ -1,0 +1,22 @@
+{
+  "measure": "net change in frequency of recorded delay codes",
+  "primary_minimum_code": 2,
+  "sensitivity_minimum_code": 1,
+  "earlier_columns": [
+    "PAY_6",
+    "PAY_5",
+    "PAY_4"
+  ],
+  "recent_columns": [
+    "PAY_3",
+    "PAY_2",
+    "PAY_0"
+  ],
+  "improving": "recent count < earlier count",
+  "deteriorating": "recent count > earlier count",
+  "stable": "binary indicator unchanged across all six months",
+  "ambiguous": "equal window counts but binary indicator changes",
+  "small_group_reporting_cutoff": 100,
+  "interpretation": "net frequency direction; not monotonic severity",
+  "definition_basis": "training predictor audit; no outcome optimisation"
+}

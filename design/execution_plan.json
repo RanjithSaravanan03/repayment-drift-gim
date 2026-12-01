@@ -1,0 +1,1556 @@
+[
+    {
+        "model": "Logistic Regression",
+        "experiment": "A",
+        "parameters": {
+            "model__C": 0.002
+        }
+    },
+    {
+        "model": "Logistic Regression",
+        "experiment": "A",
+        "parameters": {
+            "model__C": 0.003
+        }
+    },
+    {
+        "model": "Logistic Regression",
+        "experiment": "A",
+        "parameters": {
+            "model__C": 0.005
+        }
+    },
+    {
+        "model": "Logistic Regression",
+        "experiment": "A",
+        "parameters": {
+            "model__C": 0.007
+        }
+    },
+    {
+        "model": "Logistic Regression",
+        "experiment": "A",
+        "parameters": {
+            "model__C": 0.02
+        }
+    },
+    {
+        "model": "Logistic Regression",
+        "experiment": "A",
+        "parameters": {
+            "model__C": 0.03
+        }
+    },
+    {
+        "model": "Logistic Regression",
+        "experiment": "A",
+        "parameters": {
+            "model__C": 0.05
+        }
+    },
+    {
+        "model": "Logistic Regression",
+        "experiment": "A",
+        "parameters": {
+            "model__C": 0.07
+        }
+    },
+    {
+        "model": "Logistic Regression",
+        "experiment": "A",
+        "parameters": {
+            "model__C": 0.2
+        }
+    },
+    {
+        "model": "Logistic Regression",
+        "experiment": "A",
+        "parameters": {
+            "model__C": 0.3
+        }
+    },
+    {
+        "model": "Logistic Regression",
+        "experiment": "A",
+        "parameters": {
+            "model__C": 0.5
+        }
+    },
+    {
+        "model": "Logistic Regression",
+        "experiment": "A",
+        "parameters": {
+            "model__C": 0.7
+        }
+    },
+    {
+        "model": "Logistic Regression",
+        "experiment": "A",
+        "parameters": {
+            "model__C": 2.0
+        }
+    },
+    {
+        "model": "Logistic Regression",
+        "experiment": "A",
+        "parameters": {
+            "model__C": 3.0
+        }
+    },
+    {
+        "model": "Logistic Regression",
+        "experiment": "A",
+        "parameters": {
+            "model__C": 5.0
+        }
+    },
+    {
+        "model": "Logistic Regression",
+        "experiment": "A",
+        "parameters": {
+            "model__C": 7.0
+        }
+    },
+    {
+        "model": "Logistic Regression",
+        "experiment": "A",
+        "parameters": {
+            "model__C": 20.0
+        }
+    },
+    {
+        "model": "Logistic Regression",
+        "experiment": "A",
+        "parameters": {
+            "model__C": 30.0
+        }
+    },
+    {
+        "model": "Logistic Regression",
+        "experiment": "A",
+        "parameters": {
+            "model__C": 50.0
+        }
+    },
+    {
+        "model": "Logistic Regression",
+        "experiment": "A",
+        "parameters": {
+            "model__C": 70.0
+        }
+    },
+    {
+        "model": "Logistic Regression",
+        "experiment": "A",
+        "parameters": {
+            "model__C": 200.0
+        }
+    },
+    {
+        "model": "Logistic Regression",
+        "experiment": "A",
+        "parameters": {
+            "model__C": 300.0
+        }
+    },
+    {
+        "model": "Logistic Regression",
+        "experiment": "A",
+        "parameters": {
+            "model__C": 500.0
+        }
+    },
+    {
+        "model": "Logistic Regression",
+        "experiment": "B",
+        "parameters": {
+            "model__C": 0.002
+        }
+    },
+    {
+        "model": "Logistic Regression",
+        "experiment": "B",
+        "parameters": {
+            "model__C": 0.003
+        }
+    },
+    {
+        "model": "Logistic Regression",
+        "experiment": "B",
+        "parameters": {
+            "model__C": 0.005
+        }
+    },
+    {
+        "model": "Logistic Regression",
+        "experiment": "B",
+        "parameters": {
+            "model__C": 0.007
+        }
+    },
+    {
+        "model": "Logistic Regression",
+        "experiment": "B",
+        "parameters": {
+            "model__C": 0.02
+        }
+    },
+    {
+        "model": "Logistic Regression",
+        "experiment": "B",
+        "parameters": {
+            "model__C": 0.03
+        }
+    },
+    {
+        "model": "Logistic Regression",
+        "experiment": "B",
+        "parameters": {
+            "model__C": 0.05
+        }
+    },
+    {
+        "model": "Logistic Regression",
+        "experiment": "B",
+        "parameters": {
+            "model__C": 0.07
+        }
+    },
+    {
+        "model": "Logistic Regression",
+        "experiment": "B",
+        "parameters": {
+            "model__C": 0.2
+        }
+    },
+    {
+        "model": "Logistic Regression",
+        "experiment": "B",
+        "parameters": {
+            "model__C": 0.3
+        }
+    },
+    {
+        "model": "Logistic Regression",
+        "experiment": "B",
+        "parameters": {
+            "model__C": 0.5
+        }
+    },
+    {
+        "model": "Logistic Regression",
+        "experiment": "B",
+        "parameters": {
+            "model__C": 0.7
+        }
+    },
+    {
+        "model": "Logistic Regression",
+        "experiment": "B",
+        "parameters": {
+            "model__C": 2.0
+        }
+    },
+    {
+        "model": "Logistic Regression",
+        "experiment": "B",
+        "parameters": {
+            "model__C": 3.0
+        }
+    },
+    {
+        "model": "Logistic Regression",
+        "experiment": "B",
+        "parameters": {
+            "model__C": 5.0
+        }
+    },
+    {
+        "model": "Logistic Regression",
+        "experiment": "B",
+        "parameters": {
+            "model__C": 7.0
+        }
+    },
+    {
+        "model": "Logistic Regression",
+        "experiment": "B",
+        "parameters": {
+            "model__C": 20.0
+        }
+    },
+    {
+        "model": "Logistic Regression",
+        "experiment": "B",
+        "parameters": {
+            "model__C": 30.0
+        }
+    },
+    {
+        "model": "Logistic Regression",
+        "experiment": "B",
+        "parameters": {
+            "model__C": 50.0
+        }
+    },
+    {
+        "model": "Logistic Regression",
+        "experiment": "B",
+        "parameters": {
+            "model__C": 70.0
+        }
+    },
+    {
+        "model": "Logistic Regression",
+        "experiment": "B",
+        "parameters": {
+            "model__C": 200.0
+        }
+    },
+    {
+        "model": "Logistic Regression",
+        "experiment": "B",
+        "parameters": {
+            "model__C": 300.0
+        }
+    },
+    {
+        "model": "Logistic Regression",
+        "experiment": "B",
+        "parameters": {
+            "model__C": 500.0
+        }
+    },
+    {
+        "model": "Logistic Regression",
+        "experiment": "C",
+        "parameters": {
+            "model__C": 0.002
+        }
+    },
+    {
+        "model": "Logistic Regression",
+        "experiment": "C",
+        "parameters": {
+            "model__C": 0.003
+        }
+    },
+    {
+        "model": "Logistic Regression",
+        "experiment": "C",
+        "parameters": {
+            "model__C": 0.005
+        }
+    },
+    {
+        "model": "Logistic Regression",
+        "experiment": "C",
+        "parameters": {
+            "model__C": 0.007
+        }
+    },
+    {
+        "model": "Logistic Regression",
+        "experiment": "C",
+        "parameters": {
+            "model__C": 0.02
+        }
+    },
+    {
+        "model": "Logistic Regression",
+        "experiment": "C",
+        "parameters": {
+            "model__C": 0.03
+        }
+    },
+    {
+        "model": "Logistic Regression",
+        "experiment": "C",
+        "parameters": {
+            "model__C": 0.05
+        }
+    },
+    {
+        "model": "Logistic Regression",
+        "experiment": "C",
+        "parameters": {
+            "model__C": 0.07
+        }
+    },
+    {
+        "model": "Logistic Regression",
+        "experiment": "C",
+        "parameters": {
+            "model__C": 0.2
+        }
+    },
+    {
+        "model": "Logistic Regression",
+        "experiment": "C",
+        "parameters": {
+            "model__C": 0.3
+        }
+    },
+    {
+        "model": "Logistic Regression",
+        "experiment": "C",
+        "parameters": {
+            "model__C": 0.5
+        }
+    },
+    {
+        "model": "Logistic Regression",
+        "experiment": "C",
+        "parameters": {
+            "model__C": 0.7
+        }
+    },
+    {
+        "model": "Logistic Regression",
+        "experiment": "C",
+        "parameters": {
+            "model__C": 2.0
+        }
+    },
+    {
+        "model": "Logistic Regression",
+        "experiment": "C",
+        "parameters": {
+            "model__C": 3.0
+        }
+    },
+    {
+        "model": "Logistic Regression",
+        "experiment": "C",
+        "parameters": {
+            "model__C": 5.0
+        }
+    },
+    {
+        "model": "Logistic Regression",
+        "experiment": "C",
+        "parameters": {
+            "model__C": 7.0
+        }
+    },
+    {
+        "model": "Logistic Regression",
+        "experiment": "C",
+        "parameters": {
+            "model__C": 20.0
+        }
+    },
+    {
+        "model": "Logistic Regression",
+        "experiment": "C",
+        "parameters": {
+            "model__C": 30.0
+        }
+    },
+    {
+        "model": "Logistic Regression",
+        "experiment": "C",
+        "parameters": {
+            "model__C": 50.0
+        }
+    },
+    {
+        "model": "Logistic Regression",
+        "experiment": "C",
+        "parameters": {
+            "model__C": 70.0
+        }
+    },
+    {
+        "model": "Logistic Regression",
+        "experiment": "C",
+        "parameters": {
+            "model__C": 200.0
+        }
+    },
+    {
+        "model": "Logistic Regression",
+        "experiment": "C",
+        "parameters": {
+            "model__C": 300.0
+        }
+    },
+    {
+        "model": "Logistic Regression",
+        "experiment": "C",
+        "parameters": {
+            "model__C": 500.0
+        }
+    },
+    {
+        "model": "Random Forest",
+        "experiment": "A",
+        "parameters": {
+            "model__max_depth": 4,
+            "model__min_samples_leaf": 5
+        }
+    },
+    {
+        "model": "Random Forest",
+        "experiment": "A",
+        "parameters": {
+            "model__max_depth": 4,
+            "model__min_samples_leaf": 10
+        }
+    },
+    {
+        "model": "Random Forest",
+        "experiment": "A",
+        "parameters": {
+            "model__max_depth": 4,
+            "model__min_samples_leaf": 20
+        }
+    },
+    {
+        "model": "Random Forest",
+        "experiment": "A",
+        "parameters": {
+            "model__max_depth": 4,
+            "model__min_samples_leaf": 30
+        }
+    },
+    {
+        "model": "Random Forest",
+        "experiment": "A",
+        "parameters": {
+            "model__max_depth": 4,
+            "model__min_samples_leaf": 50
+        }
+    },
+    {
+        "model": "Random Forest",
+        "experiment": "A",
+        "parameters": {
+            "model__max_depth": 6,
+            "model__min_samples_leaf": 5
+        }
+    },
+    {
+        "model": "Random Forest",
+        "experiment": "A",
+        "parameters": {
+            "model__max_depth": 6,
+            "model__min_samples_leaf": 30
+        }
+    },
+    {
+        "model": "Random Forest",
+        "experiment": "A",
+        "parameters": {
+            "model__max_depth": 8,
+            "model__min_samples_leaf": 5
+        }
+    },
+    {
+        "model": "Random Forest",
+        "experiment": "A",
+        "parameters": {
+            "model__max_depth": 8,
+            "model__min_samples_leaf": 30
+        }
+    },
+    {
+        "model": "Random Forest",
+        "experiment": "A",
+        "parameters": {
+            "model__max_depth": 10,
+            "model__min_samples_leaf": 5
+        }
+    },
+    {
+        "model": "Random Forest",
+        "experiment": "A",
+        "parameters": {
+            "model__max_depth": 10,
+            "model__min_samples_leaf": 10
+        }
+    },
+    {
+        "model": "Random Forest",
+        "experiment": "A",
+        "parameters": {
+            "model__max_depth": 10,
+            "model__min_samples_leaf": 20
+        }
+    },
+    {
+        "model": "Random Forest",
+        "experiment": "A",
+        "parameters": {
+            "model__max_depth": 10,
+            "model__min_samples_leaf": 30
+        }
+    },
+    {
+        "model": "Random Forest",
+        "experiment": "A",
+        "parameters": {
+            "model__max_depth": 10,
+            "model__min_samples_leaf": 50
+        }
+    },
+    {
+        "model": "Random Forest",
+        "experiment": "A",
+        "parameters": {
+            "model__max_depth": 12,
+            "model__min_samples_leaf": 5
+        }
+    },
+    {
+        "model": "Random Forest",
+        "experiment": "A",
+        "parameters": {
+            "model__max_depth": 12,
+            "model__min_samples_leaf": 30
+        }
+    },
+    {
+        "model": "Random Forest",
+        "experiment": "A",
+        "parameters": {
+            "model__max_depth": 16,
+            "model__min_samples_leaf": 5
+        }
+    },
+    {
+        "model": "Random Forest",
+        "experiment": "A",
+        "parameters": {
+            "model__max_depth": 16,
+            "model__min_samples_leaf": 10
+        }
+    },
+    {
+        "model": "Random Forest",
+        "experiment": "A",
+        "parameters": {
+            "model__max_depth": 16,
+            "model__min_samples_leaf": 20
+        }
+    },
+    {
+        "model": "Random Forest",
+        "experiment": "A",
+        "parameters": {
+            "model__max_depth": 16,
+            "model__min_samples_leaf": 30
+        }
+    },
+    {
+        "model": "Random Forest",
+        "experiment": "A",
+        "parameters": {
+            "model__max_depth": 16,
+            "model__min_samples_leaf": 50
+        }
+    },
+    {
+        "model": "Random Forest",
+        "experiment": "B",
+        "parameters": {
+            "model__max_depth": 4,
+            "model__min_samples_leaf": 5
+        }
+    },
+    {
+        "model": "Random Forest",
+        "experiment": "B",
+        "parameters": {
+            "model__max_depth": 4,
+            "model__min_samples_leaf": 10
+        }
+    },
+    {
+        "model": "Random Forest",
+        "experiment": "B",
+        "parameters": {
+            "model__max_depth": 4,
+            "model__min_samples_leaf": 20
+        }
+    },
+    {
+        "model": "Random Forest",
+        "experiment": "B",
+        "parameters": {
+            "model__max_depth": 4,
+            "model__min_samples_leaf": 30
+        }
+    },
+    {
+        "model": "Random Forest",
+        "experiment": "B",
+        "parameters": {
+            "model__max_depth": 4,
+            "model__min_samples_leaf": 50
+        }
+    },
+    {
+        "model": "Random Forest",
+        "experiment": "B",
+        "parameters": {
+            "model__max_depth": 6,
+            "model__min_samples_leaf": 5
+        }
+    },
+    {
+        "model": "Random Forest",
+        "experiment": "B",
+        "parameters": {
+            "model__max_depth": 6,
+            "model__min_samples_leaf": 30
+        }
+    },
+    {
+        "model": "Random Forest",
+        "experiment": "B",
+        "parameters": {
+            "model__max_depth": 8,
+            "model__min_samples_leaf": 5
+        }
+    },
+    {
+        "model": "Random Forest",
+        "experiment": "B",
+        "parameters": {
+            "model__max_depth": 8,
+            "model__min_samples_leaf": 30
+        }
+    },
+    {
+        "model": "Random Forest",
+        "experiment": "B",
+        "parameters": {
+            "model__max_depth": 10,
+            "model__min_samples_leaf": 5
+        }
+    },
+    {
+        "model": "Random Forest",
+        "experiment": "B",
+        "parameters": {
+            "model__max_depth": 10,
+            "model__min_samples_leaf": 10
+        }
+    },
+    {
+        "model": "Random Forest",
+        "experiment": "B",
+        "parameters": {
+            "model__max_depth": 10,
+            "model__min_samples_leaf": 20
+        }
+    },
+    {
+        "model": "Random Forest",
+        "experiment": "B",
+        "parameters": {
+            "model__max_depth": 10,
+            "model__min_samples_leaf": 30
+        }
+    },
+    {
+        "model": "Random Forest",
+        "experiment": "B",
+        "parameters": {
+            "model__max_depth": 10,
+            "model__min_samples_leaf": 50
+        }
+    },
+    {
+        "model": "Random Forest",
+        "experiment": "B",
+        "parameters": {
+            "model__max_depth": 12,
+            "model__min_samples_leaf": 5
+        }
+    },
+    {
+        "model": "Random Forest",
+        "experiment": "B",
+        "parameters": {
+            "model__max_depth": 12,
+            "model__min_samples_leaf": 30
+        }
+    },
+    {
+        "model": "Random Forest",
+        "experiment": "B",
+        "parameters": {
+            "model__max_depth": 16,
+            "model__min_samples_leaf": 5
+        }
+    },
+    {
+        "model": "Random Forest",
+        "experiment": "B",
+        "parameters": {
+            "model__max_depth": 16,
+            "model__min_samples_leaf": 10
+        }
+    },
+    {
+        "model": "Random Forest",
+        "experiment": "B",
+        "parameters": {
+            "model__max_depth": 16,
+            "model__min_samples_leaf": 20
+        }
+    },
+    {
+        "model": "Random Forest",
+        "experiment": "B",
+        "parameters": {
+            "model__max_depth": 16,
+            "model__min_samples_leaf": 30
+        }
+    },
+    {
+        "model": "Random Forest",
+        "experiment": "B",
+        "parameters": {
+            "model__max_depth": 16,
+            "model__min_samples_leaf": 50
+        }
+    },
+    {
+        "model": "Random Forest",
+        "experiment": "C",
+        "parameters": {
+            "model__max_depth": 4,
+            "model__min_samples_leaf": 5
+        }
+    },
+    {
+        "model": "Random Forest",
+        "experiment": "C",
+        "parameters": {
+            "model__max_depth": 4,
+            "model__min_samples_leaf": 10
+        }
+    },
+    {
+        "model": "Random Forest",
+        "experiment": "C",
+        "parameters": {
+            "model__max_depth": 4,
+            "model__min_samples_leaf": 20
+        }
+    },
+    {
+        "model": "Random Forest",
+        "experiment": "C",
+        "parameters": {
+            "model__max_depth": 4,
+            "model__min_samples_leaf": 30
+        }
+    },
+    {
+        "model": "Random Forest",
+        "experiment": "C",
+        "parameters": {
+            "model__max_depth": 4,
+            "model__min_samples_leaf": 50
+        }
+    },
+    {
+        "model": "Random Forest",
+        "experiment": "C",
+        "parameters": {
+            "model__max_depth": 6,
+            "model__min_samples_leaf": 5
+        }
+    },
+    {
+        "model": "Random Forest",
+        "experiment": "C",
+        "parameters": {
+            "model__max_depth": 6,
+            "model__min_samples_leaf": 30
+        }
+    },
+    {
+        "model": "Random Forest",
+        "experiment": "C",
+        "parameters": {
+            "model__max_depth": 8,
+            "model__min_samples_leaf": 5
+        }
+    },
+    {
+        "model": "Random Forest",
+        "experiment": "C",
+        "parameters": {
+            "model__max_depth": 8,
+            "model__min_samples_leaf": 30
+        }
+    },
+    {
+        "model": "Random Forest",
+        "experiment": "C",
+        "parameters": {
+            "model__max_depth": 10,
+            "model__min_samples_leaf": 5
+        }
+    },
+    {
+        "model": "Random Forest",
+        "experiment": "C",
+        "parameters": {
+            "model__max_depth": 10,
+            "model__min_samples_leaf": 10
+        }
+    },
+    {
+        "model": "Random Forest",
+        "experiment": "C",
+        "parameters": {
+            "model__max_depth": 10,
+            "model__min_samples_leaf": 20
+        }
+    },
+    {
+        "model": "Random Forest",
+        "experiment": "C",
+        "parameters": {
+            "model__max_depth": 10,
+            "model__min_samples_leaf": 30
+        }
+    },
+    {
+        "model": "Random Forest",
+        "experiment": "C",
+        "parameters": {
+            "model__max_depth": 10,
+            "model__min_samples_leaf": 50
+        }
+    },
+    {
+        "model": "Random Forest",
+        "experiment": "C",
+        "parameters": {
+            "model__max_depth": 12,
+            "model__min_samples_leaf": 5
+        }
+    },
+    {
+        "model": "Random Forest",
+        "experiment": "C",
+        "parameters": {
+            "model__max_depth": 12,
+            "model__min_samples_leaf": 30
+        }
+    },
+    {
+        "model": "Random Forest",
+        "experiment": "C",
+        "parameters": {
+            "model__max_depth": 16,
+            "model__min_samples_leaf": 5
+        }
+    },
+    {
+        "model": "Random Forest",
+        "experiment": "C",
+        "parameters": {
+            "model__max_depth": 16,
+            "model__min_samples_leaf": 10
+        }
+    },
+    {
+        "model": "Random Forest",
+        "experiment": "C",
+        "parameters": {
+            "model__max_depth": 16,
+            "model__min_samples_leaf": 20
+        }
+    },
+    {
+        "model": "Random Forest",
+        "experiment": "C",
+        "parameters": {
+            "model__max_depth": 16,
+            "model__min_samples_leaf": 30
+        }
+    },
+    {
+        "model": "Random Forest",
+        "experiment": "C",
+        "parameters": {
+            "model__max_depth": 16,
+            "model__min_samples_leaf": 50
+        }
+    },
+    {
+        "model": "Histogram Boosting",
+        "experiment": "A",
+        "parameters": {
+            "model__learning_rate": 0.03,
+            "model__max_iter": 50,
+            "model__max_leaf_nodes": 7
+        }
+    },
+    {
+        "model": "Histogram Boosting",
+        "experiment": "A",
+        "parameters": {
+            "model__learning_rate": 0.03,
+            "model__max_iter": 50,
+            "model__max_leaf_nodes": 15
+        }
+    },
+    {
+        "model": "Histogram Boosting",
+        "experiment": "A",
+        "parameters": {
+            "model__learning_rate": 0.03,
+            "model__max_iter": 50,
+            "model__max_leaf_nodes": 31
+        }
+    },
+    {
+        "model": "Histogram Boosting",
+        "experiment": "A",
+        "parameters": {
+            "model__learning_rate": 0.03,
+            "model__max_iter": 75,
+            "model__max_leaf_nodes": 7
+        }
+    },
+    {
+        "model": "Histogram Boosting",
+        "experiment": "A",
+        "parameters": {
+            "model__learning_rate": 0.03,
+            "model__max_iter": 75,
+            "model__max_leaf_nodes": 15
+        }
+    },
+    {
+        "model": "Histogram Boosting",
+        "experiment": "A",
+        "parameters": {
+            "model__learning_rate": 0.03,
+            "model__max_iter": 75,
+            "model__max_leaf_nodes": 31
+        }
+    },
+    {
+        "model": "Histogram Boosting",
+        "experiment": "A",
+        "parameters": {
+            "model__learning_rate": 0.03,
+            "model__max_iter": 100,
+            "model__max_leaf_nodes": 7
+        }
+    },
+    {
+        "model": "Histogram Boosting",
+        "experiment": "A",
+        "parameters": {
+            "model__learning_rate": 0.03,
+            "model__max_iter": 100,
+            "model__max_leaf_nodes": 15
+        }
+    },
+    {
+        "model": "Histogram Boosting",
+        "experiment": "A",
+        "parameters": {
+            "model__learning_rate": 0.03,
+            "model__max_iter": 100,
+            "model__max_leaf_nodes": 31
+        }
+    },
+    {
+        "model": "Histogram Boosting",
+        "experiment": "A",
+        "parameters": {
+            "model__learning_rate": 0.03,
+            "model__max_iter": 150,
+            "model__max_leaf_nodes": 7
+        }
+    },
+    {
+        "model": "Histogram Boosting",
+        "experiment": "A",
+        "parameters": {
+            "model__learning_rate": 0.03,
+            "model__max_iter": 150,
+            "model__max_leaf_nodes": 15
+        }
+    },
+    {
+        "model": "Histogram Boosting",
+        "experiment": "A",
+        "parameters": {
+            "model__learning_rate": 0.03,
+            "model__max_iter": 150,
+            "model__max_leaf_nodes": 31
+        }
+    },
+    {
+        "model": "Histogram Boosting",
+        "experiment": "A",
+        "parameters": {
+            "model__learning_rate": 0.03,
+            "model__max_iter": 300,
+            "model__max_leaf_nodes": 7
+        }
+    },
+    {
+        "model": "Histogram Boosting",
+        "experiment": "A",
+        "parameters": {
+            "model__learning_rate": 0.03,
+            "model__max_iter": 300,
+            "model__max_leaf_nodes": 15
+        }
+    },
+    {
+        "model": "Histogram Boosting",
+        "experiment": "A",
+        "parameters": {
+            "model__learning_rate": 0.03,
+            "model__max_iter": 300,
+            "model__max_leaf_nodes": 31
+        }
+    },
+    {
+        "model": "Histogram Boosting",
+        "experiment": "A",
+        "parameters": {
+            "model__learning_rate": 0.05,
+            "model__max_iter": 50,
+            "model__max_leaf_nodes": 7
+        }
+    },
+    {
+        "model": "Histogram Boosting",
+        "experiment": "A",
+        "parameters": {
+            "model__learning_rate": 0.05,
+            "model__max_iter": 50,
+            "model__max_leaf_nodes": 15
+        }
+    },
+    {
+        "model": "Histogram Boosting",
+        "experiment": "A",
+        "parameters": {
+            "model__learning_rate": 0.05,
+            "model__max_iter": 50,
+            "model__max_leaf_nodes": 31
+        }
+    },
+    {
+        "model": "Histogram Boosting",
+        "experiment": "A",
+        "parameters": {
+            "model__learning_rate": 0.05,
+            "model__max_iter": 100,
+            "model__max_leaf_nodes": 7
+        }
+    },
+    {
+        "model": "Histogram Boosting",
+        "experiment": "A",
+        "parameters": {
+            "model__learning_rate": 0.05,
+            "model__max_iter": 100,
+            "model__max_leaf_nodes": 15
+        }
+    },
+    {
+        "model": "Histogram Boosting",
+        "experiment": "A",
+        "parameters": {
+            "model__learning_rate": 0.05,
+            "model__max_iter": 100,
+            "model__max_leaf_nodes": 31
+        }
+    },
+    {
+        "model": "Histogram Boosting",
+        "experiment": "B",
+        "parameters": {
+            "model__learning_rate": 0.03,
+            "model__max_iter": 50,
+            "model__max_leaf_nodes": 7
+        }
+    },
+    {
+        "model": "Histogram Boosting",
+        "experiment": "B",
+        "parameters": {
+            "model__learning_rate": 0.03,
+            "model__max_iter": 50,
+            "model__max_leaf_nodes": 15
+        }
+    },
+    {
+        "model": "Histogram Boosting",
+        "experiment": "B",
+        "parameters": {
+            "model__learning_rate": 0.03,
+            "model__max_iter": 50,
+            "model__max_leaf_nodes": 31
+        }
+    },
+    {
+        "model": "Histogram Boosting",
+        "experiment": "B",
+        "parameters": {
+            "model__learning_rate": 0.03,
+            "model__max_iter": 75,
+            "model__max_leaf_nodes": 7
+        }
+    },
+    {
+        "model": "Histogram Boosting",
+        "experiment": "B",
+        "parameters": {
+            "model__learning_rate": 0.03,
+            "model__max_iter": 75,
+            "model__max_leaf_nodes": 15
+        }
+    },
+    {
+        "model": "Histogram Boosting",
+        "experiment": "B",
+        "parameters": {
+            "model__learning_rate": 0.03,
+            "model__max_iter": 75,
+            "model__max_leaf_nodes": 31
+        }
+    },
+    {
+        "model": "Histogram Boosting",
+        "experiment": "B",
+        "parameters": {
+            "model__learning_rate": 0.03,
+            "model__max_iter": 100,
+            "model__max_leaf_nodes": 7
+        }
+    },
+    {
+        "model": "Histogram Boosting",
+        "experiment": "B",
+        "parameters": {
+            "model__learning_rate": 0.03,
+            "model__max_iter": 100,
+            "model__max_leaf_nodes": 15
+        }
+    },
+    {
+        "model": "Histogram Boosting",
+        "experiment": "B",
+        "parameters": {
+            "model__learning_rate": 0.03,
+            "model__max_iter": 100,
+            "model__max_leaf_nodes": 31
+        }
+    },
+    {
+        "model": "Histogram Boosting",
+        "experiment": "B",
+        "parameters": {
+            "model__learning_rate": 0.03,
+            "model__max_iter": 150,
+            "model__max_leaf_nodes": 7
+        }
+    },
+    {
+        "model": "Histogram Boosting",
+        "experiment": "B",
+        "parameters": {
+            "model__learning_rate": 0.03,
+            "model__max_iter": 150,
+            "model__max_leaf_nodes": 15
+        }
+    },
+    {
+        "model": "Histogram Boosting",
+        "experiment": "B",
+        "parameters": {
+            "model__learning_rate": 0.03,
+            "model__max_iter": 150,
+            "model__max_leaf_nodes": 31
+        }
+    },
+    {
+        "model": "Histogram Boosting",
+        "experiment": "B",
+        "parameters": {
+            "model__learning_rate": 0.03,
+            "model__max_iter": 300,
+            "model__max_leaf_nodes": 7
+        }
+    },
+    {
+        "model": "Histogram Boosting",
+        "experiment": "B",
+        "parameters": {
+            "model__learning_rate": 0.03,
+            "model__max_iter": 300,
+            "model__max_leaf_nodes": 15
+        }
+    },
+    {
+        "model": "Histogram Boosting",
+        "experiment": "B",
+        "parameters": {
+            "model__learning_rate": 0.03,
+            "model__max_iter": 300,
+            "model__max_leaf_nodes": 31
+        }
+    },
+    {
+        "model": "Histogram Boosting",
+        "experiment": "B",
+        "parameters": {
+            "model__learning_rate": 0.05,
+            "model__max_iter": 50,
+            "model__max_leaf_nodes": 7
+        }
+    },
+    {
+        "model": "Histogram Boosting",
+        "experiment": "B",
+        "parameters": {
+            "model__learning_rate": 0.05,
+            "model__max_iter": 50,
+            "model__max_leaf_nodes": 15
+        }
+    },
+    {
+        "model": "Histogram Boosting",
+        "experiment": "B",
+        "parameters": {
+            "model__learning_rate": 0.05,
+            "model__max_iter": 50,
+            "model__max_leaf_nodes": 31
+        }
+    },
+    {
+        "model": "Histogram Boosting",
+        "experiment": "B",
+        "parameters": {
+            "model__learning_rate": 0.05,
+            "model__max_iter": 100,
+            "model__max_leaf_nodes": 7
+        }
+    },
+    {
+        "model": "Histogram Boosting",
+        "experiment": "B",
+        "parameters": {
+            "model__learning_rate": 0.05,
+            "model__max_iter": 100,
+            "model__max_leaf_nodes": 15
+        }
+    },
+    {
+        "model": "Histogram Boosting",
+        "experiment": "B",
+        "parameters": {
+            "model__learning_rate": 0.05,
+            "model__max_iter": 100,
+            "model__max_leaf_nodes": 31
+        }
+    },
+    {
+        "model": "Histogram Boosting",
+        "experiment": "C",
+        "parameters": {
+            "model__learning_rate": 0.03,
+            "model__max_iter": 50,
+            "model__max_leaf_nodes": 7
+        }
+    },
+    {
+        "model": "Histogram Boosting",
+        "experiment": "C",
+        "parameters": {
+            "model__learning_rate": 0.03,
+            "model__max_iter": 50,
+            "model__max_leaf_nodes": 15
+        }
+    },
+    {
+        "model": "Histogram Boosting",
+        "experiment": "C",
+        "parameters": {
+            "model__learning_rate": 0.03,
+            "model__max_iter": 50,
+            "model__max_leaf_nodes": 31
+        }
+    },
+    {
+        "model": "Histogram Boosting",
+        "experiment": "C",
+        "parameters": {
+            "model__learning_rate": 0.03,
+            "model__max_iter": 75,
+            "model__max_leaf_nodes": 7
+        }
+    },
+    {
+        "model": "Histogram Boosting",
+        "experiment": "C",
+        "parameters": {
+            "model__learning_rate": 0.03,
+            "model__max_iter": 75,
+            "model__max_leaf_nodes": 15
+        }
+    },
+    {
+        "model": "Histogram Boosting",
+        "experiment": "C",
+        "parameters": {
+            "model__learning_rate": 0.03,
+            "model__max_iter": 75,
+            "model__max_leaf_nodes": 31
+        }
+    },
+    {
+        "model": "Histogram Boosting",
+        "experiment": "C",
+        "parameters": {
+            "model__learning_rate": 0.03,
+            "model__max_iter": 100,
+            "model__max_leaf_nodes": 7
+        }
+    },
+    {
+        "model": "Histogram Boosting",
+        "experiment": "C",
+        "parameters": {
+            "model__learning_rate": 0.03,
+            "model__max_iter": 100,
+            "model__max_leaf_nodes": 15
+        }
+    },
+    {
+        "model": "Histogram Boosting",
+        "experiment": "C",
+        "parameters": {
+            "model__learning_rate": 0.03,
+            "model__max_iter": 100,
+            "model__max_leaf_nodes": 31
+        }
+    },
+    {
+        "model": "Histogram Boosting",
+        "experiment": "C",
+        "parameters": {
+            "model__learning_rate": 0.03,
+            "model__max_iter": 150,
+            "model__max_leaf_nodes": 7
+        }
+    },
+    {
+        "model": "Histogram Boosting",
+        "experiment": "C",
+        "parameters": {
+            "model__learning_rate": 0.03,
+            "model__max_iter": 150,
+            "model__max_leaf_nodes": 15
+        }
+    },
+    {
+        "model": "Histogram Boosting",
+        "experiment": "C",
+        "parameters": {
+            "model__learning_rate": 0.03,
+            "model__max_iter": 150,
+            "model__max_leaf_nodes": 31
+        }
+    },
+    {
+        "model": "Histogram Boosting",
+        "experiment": "C",
+        "parameters": {
+            "model__learning_rate": 0.03,
+            "model__max_iter": 300,
+            "model__max_leaf_nodes": 7
+        }
+    },
+    {
+        "model": "Histogram Boosting",
+        "experiment": "C",
+        "parameters": {
+            "model__learning_rate": 0.03,
+            "model__max_iter": 300,
+            "model__max_leaf_nodes": 15
+        }
+    },
+    {
+        "model": "Histogram Boosting",
+        "experiment": "C",
+        "parameters": {
+            "model__learning_rate": 0.03,
+            "model__max_iter": 300,
+            "model__max_leaf_nodes": 31
+        }
+    },
+    {
+        "model": "Histogram Boosting",
+        "experiment": "C",
+        "parameters": {
+            "model__learning_rate": 0.05,
+            "model__max_iter": 50,
+            "model__max_leaf_nodes": 7
+        }
+    },
+    {
+        "model": "Histogram Boosting",
+        "experiment": "C",
+        "parameters": {
+            "model__learning_rate": 0.05,
+            "model__max_iter": 50,
+            "model__max_leaf_nodes": 15
+        }
+    },
+    {
+        "model": "Histogram Boosting",
+        "experiment": "C",
+        "parameters": {
+            "model__learning_rate": 0.05,
+            "model__max_iter": 50,
+            "model__max_leaf_nodes": 31
+        }
+    },
+    {
+        "model": "Histogram Boosting",
+        "experiment": "C",
+        "parameters": {
+            "model__learning_rate": 0.05,
+            "model__max_iter": 100,
+            "model__max_leaf_nodes": 7
+        }
+    },
+    {
+        "model": "Histogram Boosting",
+        "experiment": "C",
+        "parameters": {
+            "model__learning_rate": 0.05,
+            "model__max_iter": 100,
+            "model__max_leaf_nodes": 15
+        }
+    },
+    {
+        "model": "Histogram Boosting",
+        "experiment": "C",
+        "parameters": {
+            "model__learning_rate": 0.05,
+            "model__max_iter": 100,
+            "model__max_leaf_nodes": 31
+        }
+    }
+]

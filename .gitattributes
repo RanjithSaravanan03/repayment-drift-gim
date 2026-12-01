@@ -1,0 +1,5 @@
+# Preserve the original source bytes for checksum verification.
+data/credit_card_clients.csv -text whitespace=cr-at-eol
+design/*.csv -text whitespace=cr-at-eol
+design/*.json -text whitespace=cr-at-eol
+history/*.csv -text whitespace=cr-at-eol

@@ -1,20 +1,20 @@
 \begin{table}[ht]
 \centering\footnotesize
-\caption{Cross-validation, validation, and test performance. Bold marks the frozen primary model.}
+\caption{Scores by input set. Bold marks the model chosen before the final test.}
 \label{tab:models}
-\begin{tabular}{@{}lrrrrrr@{}}
+\begin{tabular}{@{}lrrrrr@{}}
 \toprule
-Model & CV AP & Val. AP & Test AP & AUC & Brier & Log loss \\
+Model & CV AP & Val. AP & Test AP & AUC & Brier \\
 \midrule
-Logistic A & 0.502 & 0.518 & 0.519 & 0.759 & 0.137 & 0.439 \\
-Logistic B & 0.530 & 0.541 & 0.561 & 0.780 & 0.133 & 0.428 \\
-Logistic C & 0.536 & 0.548 & 0.566 & 0.782 & 0.133 & 0.425 \\
-Forest A & 0.536 & 0.535 & 0.541 & 0.769 & 0.136 & 0.433 \\
-Forest B & 0.554 & 0.558 & 0.565 & 0.784 & 0.132 & 0.424 \\
-Forest C & 0.562 & 0.557 & 0.569 & 0.787 & 0.132 & 0.422 \\
-Boosting A & 0.526 & 0.533 & 0.542 & 0.767 & 0.135 & 0.433 \\
-Boosting B & 0.554 & 0.556 & 0.570 & 0.784 & 0.132 & 0.423 \\
-\textbf{Boosting C} & 0.558 & 0.558 & 0.571 & 0.788 & 0.131 & 0.421 \\
+Logistic A & 0.502 & 0.518 & 0.519 & 0.759 & 0.137 \\
+Logistic B & 0.530 & 0.541 & 0.561 & 0.780 & 0.133 \\
+Logistic C & 0.536 & 0.548 & 0.566 & 0.782 & 0.133 \\
+Forest A & 0.536 & 0.535 & 0.541 & 0.769 & 0.136 \\
+Forest B & 0.554 & 0.558 & 0.565 & 0.784 & 0.132 \\
+Forest C & 0.562 & 0.557 & 0.569 & 0.787 & 0.132 \\
+Boosting A & 0.526 & 0.533 & 0.542 & 0.767 & 0.135 \\
+Boosting B & 0.554 & 0.556 & 0.570 & 0.784 & 0.132 \\
+\textbf{Boosting C} & 0.558 & 0.558 & 0.571 & 0.788 & 0.131 \\
 \bottomrule
 \end{tabular}
 \end{table}

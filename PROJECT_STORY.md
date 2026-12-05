@@ -94,4 +94,4 @@ Start with what the team controls. Retain the monthly records, specify how many 
 
 The data cover one issuer and one historical window. The study measures who would have appeared in the review queue and subsequently defaulted. A later cohort would show how well the ranking travels over time, and an intervention study would answer whether contacting the accounts changes repayment.
 
-[IEEE report](report/main.pdf) · [Project repository](https://github.com/Saranath07/repayment-drift)
+[IEEE report](report/main.pdf) · [Project repository](https://github.com/RanjithSaravanan03/repayment-drift-gim)

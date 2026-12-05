@@ -39,9 +39,9 @@ def main(results):
             if key == winner:
                 label = rf"\textbf{{{label}}}"
             rows.append(f"{label} & {cv.loc[key, 'average_precision']:.3f} & {val.loc[key, 'AP']:.3f} & "
-                        f"{held.AP:.3f} & {held.ROC_AUC:.3f} & {held.Brier:.3f} & {held.log_loss:.3f}")
-    latex_table("model_table.tex", "Cross-validation, validation, and test performance. Bold marks the frozen primary model.",
-                "tab:models", "lrrrrrr", r"Model & CV AP & Val. AP & Test AP & AUC & Brier & Log loss", rows)
+                        f"{held.AP:.3f} & {held.ROC_AUC:.3f} & {held.Brier:.3f}")
+    latex_table("model_table.tex", "Scores by input set. Bold marks the model chosen before the final test.",
+                "tab:models", "lrrrrr", r"Model & CV AP & Val. AP & Test AP & AUC & Brier", rows)
 
     paired = pd.read_csv(results / "test_paired.csv").query("analysis == 'AP'").set_index("contrast")
     def interval(key):
@@ -50,7 +50,7 @@ def main(results):
 
     rows = [f"{family} & {interval(model + ':B-A')} & {interval(model + ':C-B')}"
             for model, family in MODEL_NAMES.items()]
-    latex_table("contrast_table.tex", "Held-out AP differences with pointwise paired 95\\% group-bootstrap intervals.",
+    latex_table("contrast_table.tex", "Changes in test AP with paired 95\\% intervals.",
                 "tab:contrasts", "lll", r"Family & B minus A & C minus B", rows)
 
     rates = {
@@ -64,8 +64,8 @@ def main(results):
             cell = table.loc[path]
             label = f"{cell.defaults}/{cell.customers} ({100 * cell.rate:.1f}\\%)"
             row.append(label + ("*" if cell.small_group else ""))
-        rows.append(" & ".join([path.capitalize(), *row]))
-    latex_table("path_table.tex", "Defaults among latest-status-0 customers by path. * Fewer than 100 customers.",
+        rows.append(" & ".join([{"deteriorating": "Worsening", "ambiguous": "Mixed"}.get(path, path.capitalize()), *row]))
+    latex_table("path_table.tex", "Defaults among customers whose latest code was 0. * Fewer than 100 customers.",
                 "tab:paths", "lll", r"Path & Validation & Test", rows)
 
     cap = pd.read_csv(results / "test_capacity.csv").set_index(["predictor", "capacity"])
@@ -76,7 +76,7 @@ def main(results):
             f"{100*q:.0f}\\% & {selected.k:.0f} & {selected.captured:.0f} & {latest.captured:.0f} & "
             f"{random.captured:.1f} & {100*selected.precision:.1f}\\% & {100*selected.recall:.1f}\\%"
         )
-    latex_table("capacity_table.tex", "Held-out defaults captured at equal review capacities. Precision and recall refer to the primary model.",
+    latex_table("capacity_table.tex", "Test defaults found at each review limit. Precision and recall are for the selected model.",
                 "tab:capacity", "rrrrrrr", r"Share & Slots & Model & Latest & Random & Prec. & Recall", rows)
 
     fig, ax = plt.subplots(figsize=(4.1, 2.4), layout="constrained")

@@ -1,0 +1,76 @@
+{
+  "packages": {
+    "torch": "2.11.0",
+    "numpy": "2.2.6",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.7.1",
+    "xgboost": "3.1.1"
+  },
+  "neural_hidden_epochs": [
+    [
+      24,
+      12
+    ],
+    [
+      24,
+      24
+    ],
+    [
+      48,
+      12
+    ],
+    [
+      48,
+      24
+    ]
+  ],
+  "xgb_original_candidate_ids": [
+    4,
+    10,
+    13,
+    12
+  ],
+  "xgb_configs": [
+    {
+      "subsample": 0.75,
+      "reg_lambda": 1.0,
+      "n_estimators": 150,
+      "min_child_weight": 15,
+      "max_depth": 4,
+      "learning_rate": 0.025,
+      "colsample_bytree": 1.0
+    },
+    {
+      "subsample": 0.75,
+      "reg_lambda": 5.0,
+      "n_estimators": 300,
+      "min_child_weight": 15,
+      "max_depth": 4,
+      "learning_rate": 0.025,
+      "colsample_bytree": 0.75
+    },
+    {
+      "subsample": 0.75,
+      "reg_lambda": 15.0,
+      "n_estimators": 300,
+      "min_child_weight": 1,
+      "max_depth": 4,
+      "learning_rate": 0.025,
+      "colsample_bytree": 0.75
+    },
+    {
+      "subsample": 0.75,
+      "reg_lambda": 15.0,
+      "n_estimators": 75,
+      "min_child_weight": 5,
+      "max_depth": 6,
+      "learning_rate": 0.05,
+      "colsample_bytree": 0.75
+    }
+  ],
+  "encoder": {
+    "hidden": 24,
+    "epochs": 16,
+    "supervision": "observed next-month status and amounts"
+  }
+}

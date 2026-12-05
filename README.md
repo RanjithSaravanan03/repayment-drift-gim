@@ -9,6 +9,7 @@ and histogram gradient boosting.
 
 - [Complete project story, including the validation follow-ups](PROJECT_STORY.md)
 - [Original presentation script](STORY.md)
+- [Neural models and frozen LSTM feature experiment](followups/neural/README.md)
 - [IEEE report PDF](report/main.pdf) and [LaTeX source](report/main.tex)
 - [Frozen evaluation choices](results/freeze.json) and [evaluation design](DESIGN.md)
 
@@ -49,11 +50,12 @@ installed.
 
 ~~~sh
 python report/make_tables.py --results results
+python report/make_recall_figure.py followups/xgboost/validation_predictions.csv
 cd report
 latexmk -pdf -interaction=nonstopmode -halt-on-error main.tex
 ~~~
 
-The result summary paragraphs in results.tex describe the released run.
+The result summary paragraphs in main.tex describe the released run.
 For a materially different reproduction, review those paragraphs against
 the new tables before reusing the manuscript.
 

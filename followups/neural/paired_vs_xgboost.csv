@@ -1,0 +1,11 @@
+model,metric,delta,lower95,upper95
+MLP C,average_precision,-0.007269277116687789,-0.018037013838549356,0.004574316216089945
+MLP C,captured,-5.0,-13.0,8.0
+Supervised LSTM C,average_precision,-0.002448796907629114,-0.011923344835084036,0.007608760609993422
+Supervised LSTM C,captured,-5.0,-16.0,6.024999999999977
+XGBoost + frozen LSTM,average_precision,-0.004323290912029654,-0.010823771561966714,0.002490673835570587
+XGBoost + frozen LSTM,captured,-3.0,-10.0,8.0
+Matched XGBoost C,average_precision,0.0,0.0,0.0
+Matched XGBoost C,captured,0.0,0.0,0.0
+XGBoost + PCA,average_precision,-0.006935547913102136,-0.013345763692180285,-5.7891502923465695e-05
+XGBoost + PCA,captured,-6.0,-12.0,7.024999999999977

@@ -13,3 +13,4 @@ results/cv_cache*/
 *.tmp
 runs/
 followups/*/folds/
+followups/neural/fold-*.csv

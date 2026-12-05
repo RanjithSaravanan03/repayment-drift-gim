@@ -79,6 +79,26 @@ def main(results):
     latex_table("capacity_table.tex", "Test defaults found at each review limit. Precision and recall are for the selected model.",
                 "tab:capacity", "rrrrrrr", r"Share & Slots & Model & Latest & Random & Prec. & Recall", rows)
 
+    predictions = pd.read_csv(results / "test_predictions.csv")
+    predictions["latest"] = predictions.PAY_0.clip(lower=0)
+    queue = predictions.sort_values([winner, "ID"], ascending=[False, True]).head(600)
+    rule = predictions.sort_values(["latest", "ID"], ascending=[False, True]).head(600)
+    added = queue[~queue.ID.isin(rule.ID)]
+    removed = rule[~rule.ID.isin(queue.ID)]
+    tie_rule = cap.loc[("latest_tie_expected", .10), "captured"]
+    tie_gain = pd.read_csv(results / "test_paired.csv").query(
+        "contrast == 'selected-latest_tie_expected' and capacity == .10 and metric == 'captured'"
+    ).iloc[0]
+    (REPORT / "review_check.tex").write_text(
+        f"The two lists agreed on {600 - len(added)} accounts. The difference came down to "
+        f"{len(added)} places. Of the accounts the model added, {added['default'].sum()} defaulted. "
+        f"Of the accounts it dropped, {removed['default'].sum()} defaulted. "
+        f"When all accounts tied at the cutoff had an equal chance of review, the status "
+        f"rule was expected to find {tie_rule:.1f} defaults. The gain was "
+        f"{tie_gain.estimate:.1f} defaults, with a paired 95\\% interval from "
+        f"{tie_gain.lower:.1f} to {tie_gain.upper:.1f}. This gives a similar result to using customer IDs.\n"
+    )
+
     fig, ax = plt.subplots(figsize=(4.1, 2.4), layout="constrained")
     for label, legend, color, style, marker in [
         (winner, "Primary model", "#184886", "-", "o"),

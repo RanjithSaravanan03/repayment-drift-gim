@@ -26,7 +26,7 @@ We test that decision with a queue of 600 accounts. The team starts with the hig
 We ask whether raw history helps, whether summaries add value, whether different histories matter when the latest code is the same, and whether the model finds more defaults at the same workload.
 
 \section{Related Work}
-\textbf{How much history should a model see?} Kennedy et al. tested different lengths of payment history and different lengths for the period they wanted to predict, using Irish credit data \cite{kennedy}. We fix the prediction period at one month and compare one month of records with six.
+\textbf{How much history should a model see?} Kennedy et al. tested different lengths of payment history and different prediction periods using Irish credit data \cite{kennedy}. Khandani et al. showed that changes in bank-account activity can help predict late credit-card payments \cite{khandani}. We keep the prediction period at one month and test what the earlier credit-card records add when the latest records are already known.
 
 \textbf{How should a model use that history?} Yeh and Lien compared default models on the same Taiwanese data \cite{yeh}. Ala'raj et al. used the monthly records as a sequence in a neural network \cite{alaraj}. Hlongwane et al. added three-month summaries and used them in credit scores that are easier to explain \cite{hlongwane}. These studies show that both sequences and summaries were already in use.
 
@@ -96,6 +96,12 @@ Within boosting, the one-month list found 427 defaults. The six-month list found
 \label{fig:capture}
 \end{figure}
 
+\subsection{Did the predicted chances match what happened?}
+If a group has an average predicted chance of 20\%, we would expect about 20 in every 100 accounts in that group to default. We grouped the chosen model's saved test scores and compared predicted and actual rates \cite{calibration}. \input{calibration_summary}
+In the 50--75\% score range, the average prediction was 64.2\% and the actual rate was 67.2\%. The highest range had only 92 accounts. These checks use the original scores as saved. They show how the chances behaved in this sample.
+
+\input{calibration_table}
+
 \raggedbottom
 \section{Discussion}
 \subsection{Would nine more defaults make the change worthwhile?}
@@ -106,7 +112,7 @@ We ran an extra XGBoost comparison on the 6,000 validation accounts. It gave 0.5
 
 At 600 reviews, even a perfect ranking can find at most 600 of the 1,360 validation defaults. That puts the recall limit at 44.1\%. XGBoost reached 90\% recall after 4,020 reviews, or 67\% of the sample. At that point 30.4\% of the reviewed accounts defaulted. Fig.~\ref{fig:recall} shows the trade-off. A high recall target requires enough review slots, and a model should be judged at the workload the team can support.
 
-XGBoost led the later comparisons on validation. Its gain needs a fresh test.
+Histogram gradient boosting was the model chosen for the final test. The XGBoost numbers come from validation alone. A fresh test would show whether those numbers hold for new accounts.
 
 \smallskip\noindent\begin{minipage}{\columnwidth}
 \centering
@@ -122,17 +128,20 @@ The data cover one issuer in 2005, and the test holds out different customers fr
 The earlier months helped all three models rank defaults. At 600 reviews, the chosen model changed 31 accounts and found nine more defaults than the status rule. The decision for a lender is whether that gain holds on recent accounts and justifies changing the review list.
 
 \section{Reproducibility}
-The repository contains the data and its source, the splits, fold results, saved predictions, code, and run steps. The final test used Python 3.13, scikit-learn 1.7.2, NumPy 2.3.5, and pandas 2.3.3. The README explains how to rerun tuning, validation, and testing. \url{https://github.com/RanjithSaravanan03/repayment-drift-gim}.
+The public README links to the data checksum, the fixed splits and folds, the search results, the model choices saved before testing, and the saved predictions. It also gives the commands to rerun the work. The final test used Python 3.13, scikit-learn 1.7.2, NumPy 2.3.5, and pandas 2.3.3. The report source zip includes the script that builds the tables from those files. \url{https://github.com/RanjithSaravanan03/repayment-drift-gim}.
 
 \subsection{AI Use Declaration}
 Anthropic Claude helped organize notes and edit wording and LaTeX in an earlier draft. OpenAI Codex helped prepare and check analysis scripts, organize the repository, summarize results, and edit this report. Claude Opus through Antigravity gave feedback on the evaluation plan.
 
-\begin{thebibliography}{6}
+\IEEEtriggeratref{2}
+\begin{thebibliography}{8}
 \bibitem{kennedy} K. Kennedy, B. Mac Namee, S. J. Delany, M. O'Sullivan, and N. Watson, A window of opportunity: Assessing behavioural scoring, \emph{Expert Syst. Appl.}, vol. 40, no. 4, pp. 1372--1380, 2013, doi: \href{https://doi.org/10.1016/j.eswa.2012.08.052}{10.1016/j.eswa.2012.08.052}.
+\bibitem{khandani} A. E. Khandani, A. J. Kim, and A. W. Lo, Consumer credit-risk models via machine-learning algorithms, \emph{J. Bank. Financ.}, vol. 34, no. 11, pp. 2767--2787, 2010, doi: \href{https://doi.org/10.1016/j.jbankfin.2010.06.001}{10.1016/j.jbankfin.2010.06.001}.
 \bibitem{yeh} I.-C. Yeh and C.-H. Lien, The comparisons of data mining techniques for the predictive accuracy of probability of default of credit card clients, \emph{Expert Syst. Appl.}, vol. 36, no. 2, pp. 2473--2480, 2009.
 \bibitem{alaraj} M. Ala'raj, M. F. Abbod, and M. Majdalawieh, Modelling customers credit card behaviour using bidirectional LSTM neural networks, \emph{J. Big Data}, vol. 8, Art. no. 69, 2021, doi: \href{https://doi.org/10.1186/s40537-021-00461-7}{10.1186/s40537-021-00461-7}.
 \bibitem{hlongwane} R. Hlongwane, K. Ramaboa, and W. Mongwe, A novel framework for enhancing transparency in credit scoring: Leveraging Shapley values for interpretable credit scorecards, \emph{PLoS One}, vol. 19, no. 8, Art. no. e0308718, 2024, doi: \href{https://doi.org/10.1371/journal.pone.0308718}{10.1371/journal.pone.0308718}.
 \bibitem{uci} I.-C. Yeh, \emph{Default of Credit Card Clients}, UCI Machine Learning Repository, 2009, doi: \href{https://doi.org/10.24432/C55S3H}{10.24432/C55S3H}.
 \bibitem{saito} T. Saito and M. Rehmsmeier, The precision-recall plot is more informative than the ROC plot when evaluating binary classifiers on imbalanced datasets, \emph{PLoS One}, vol. 10, no. 3, Art. no. e0118432, 2015.
+\bibitem{calibration} A. Niculescu-Mizil and R. Caruana, Predicting good probabilities with supervised learning, in \emph{Proc. ICML}, 2005, pp. 625--632, doi: \href{https://doi.org/10.1145/1102351.1102430}{10.1145/1102351.1102430}.
 \end{thebibliography}
 \end{document}

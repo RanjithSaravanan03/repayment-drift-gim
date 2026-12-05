@@ -99,6 +99,30 @@ def main(results):
         f"{tie_gain.lower:.1f} to {tie_gain.upper:.1f}. This gives a similar result to using customer IDs.\n"
     )
 
+    # Compare the frozen model with one probability learned from training alone.
+    design = REPORT.parent / "design"
+    train_ids = pd.read_csv(design / "split_assignments.csv").query("split == 'train'").ID
+    target = "default payment next month"
+    labels = pd.read_csv(REPORT.parent / "data" / "credit_card_clients.csv", skiprows=1,
+                         usecols=["ID", target]).set_index("ID")[target]
+    train_rate = labels.loc[train_ids].mean()
+    actual = predictions["default"]
+    scored = predictions.assign(band=pd.cut(predictions[winner], [0, .10, .25, .50, .75, 1],
+                                             include_lowest=True))
+    bands = scored.groupby("band", observed=False).agg(
+        accounts=("ID", "size"), predicted=(winner, "mean"), observed=("default", "mean")
+    )
+    band_names = [r"0--10\%", r"$>$10--25\%", r"$>$25--50\%", r"$>$50--75\%", r"$>$75--100\%"]
+    rows = [f"{name} & {row.accounts:,} & {100 * row.predicted:.1f}\\% & {100 * row.observed:.1f}\\%"
+            for name, row in zip(band_names, bands.itertuples(), strict=True) if row.accounts]
+    latex_table("calibration_table.tex", "Predicted chances and actual default rates on the final test.",
+                "tab:calibration", "lrrr", r"Score range & Accounts & Predicted & Actual", rows)
+    (REPORT / "calibration_summary.tex").write_text(
+        f"Giving everyone the training default rate ({100 * train_rate:.1f}\\%) produced a test Brier "
+        f"score of {((actual - train_rate) ** 2).mean():.3f}. The chosen model scored "
+        f"{((actual - predictions[winner]) ** 2).mean():.3f}.\n"
+    )
+
     fig, ax = plt.subplots(figsize=(4.1, 2.4), layout="constrained")
     for label, legend, color, style, marker in [
         (winner, "Primary model", "#184886", "-", "o"),

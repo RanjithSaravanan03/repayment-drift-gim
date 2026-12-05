@@ -10,7 +10,7 @@ and histogram gradient boosting.
 - [Complete project story, including the validation follow-ups](PROJECT_STORY.md)
 - [Original presentation script](STORY.md)
 - [Neural models and frozen LSTM feature experiment](followups/neural/README.md)
-- [IEEE report PDF](report/main.pdf) and [LaTeX source](report/main.tex)
+- [Final report (PDF)](report/main.pdf) and [LaTeX source](report/main.tex)
 - [Frozen evaluation choices](results/freeze.json) and [evaluation design](DESIGN.md)
 - [Dataset and checksum](data/README.md), [customer splits](design/split_assignments.csv), [training folds](design/training_cv_assignments_v1.csv), and [fold results](results/cv_folds.csv)
 - [Saved test predictions](results/test_predictions.csv) and [paired comparisons](results/test_paired.csv)
